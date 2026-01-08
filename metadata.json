@@ -1,0 +1,8 @@
+{
+  "name": "EdSkill AI Hub",
+  "description": "A high-performance, aesthetically pleasing AI chat dashboard for writing, learning, and creative image generation, powered by Gemini.",
+  "requestFramePermissions": [
+    "camera",
+    "microphone"
+  ]
+}
